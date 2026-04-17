@@ -1,0 +1,24 @@
+pubmed:
+  # 深度学习主线：跨物种保留
+  - "(graph neural network OR graph transformer OR graph representation learning OR knowledge graph) AND (biology OR biomedical OR genomics OR transcriptomics OR proteomics OR single-cell)"
+  - "(deep learning OR transformer OR foundation model OR multimodal) AND (bioinformatics OR genomics OR transcriptomics OR proteomics OR single-cell)"
+  # 你和师兄共有主线：植物/农学 × AI/生信
+  - "(plant OR crop OR agriculture OR rice OR maize OR wheat) AND (deep learning OR machine learning OR bioinformatics OR genomics OR transcriptomics)"
+  - "(plant OR crop OR rice OR maize OR wheat) AND (single-cell OR spatial transcriptomics OR regulatory network OR multi-omics OR GWAS OR TWAS)"
+  # 偏方法和调控网络
+  - "(gene regulatory network OR regulatory network OR network inference) AND (deep learning OR graph neural network OR transformer)"
+  - "(GWAS OR TWAS OR genomic prediction) AND (deep learning OR machine learning OR graph neural network)"
+
+biorxiv:
+  - '"graph neural network" biology genomics'
+  - '"graph transformer" biology genomics'
+  - '"deep learning" bioinformatics'
+  - '"single-cell" transformer'
+  - '"GWAS" "deep learning"'
+  - '"gene regulatory network" graph'
+
+arxiv:
+  - "all:(graph neural network OR graph transformer) AND all:(biology OR bioinformatics OR genomics OR single-cell)"
+  - "all:(deep learning OR transformer OR foundation model) AND all:(bioinformatics OR genomics OR transcriptomics)"
+  - "all:(single-cell OR spatial transcriptomics) AND all:(transformer OR graph)"
+  - "all:(gene regulatory network OR GWAS OR TWAS) AND all:(deep learning OR graph)"

@@ -1,0 +1,129 @@
+# priority 越大，说明越值得优先推荐。
+# keep_if_matched 为 true 表示只要命中该类关键词，就算不是植物文章也保留；
+# 这正是为了覆盖人类/动物中的深度学习方法学论文。
+categories:
+  graph_ml:
+    label: 图学习 / GNN / Graph Transformer
+    priority: 100
+    keep_if_matched: true
+    keywords:
+      - graph neural network
+      - graph transformer
+      - graph representation learning
+      - graph attention
+      - graph convolution
+      - graph foundation model
+      - knowledge graph
+      - graph reasoning
+      - graph contrastive learning
+      - heterogeneous graph
+      - hypergraph
+      - molecular graph
+      - biological graph
+      - regulatory graph
+      - cell graph
+
+  deep_learning_core:
+    label: 深度学习核心方法
+    priority: 85
+    keep_if_matched: true
+    keywords:
+      - deep learning
+      - transformer
+      - attention mechanism
+      - foundation model
+      - large language model
+      - multimodal
+      - representation learning
+      - self-supervised
+      - generative model
+      - diffusion model
+      - neural network
+
+  single_cell_spatial:
+    label: 单细胞 / 空间组学
+    priority: 70
+    keep_if_matched: false
+    keywords:
+      - single-cell
+      - single cell
+      - scRNA-seq
+      - snRNA-seq
+      - spatial transcriptomics
+      - scATAC-seq
+      - spatial omics
+      - cell type annotation
+
+  gwas_twas_prediction:
+    label: GWAS / TWAS / 基因组预测
+    priority: 68
+    keep_if_matched: false
+    keywords:
+      - gwas
+      - twas
+      - genomic prediction
+      - genomic selection
+      - phenotype prediction
+      - qtl
+      - fine-mapping
+      - polygenic
+      - eQTL
+
+  regulatory_network_multiomics:
+    label: 调控网络 / 多组学
+    priority: 66
+    keep_if_matched: false
+    keywords:
+      - regulatory network
+      - gene regulatory network
+      - network inference
+      - multi-omics
+      - integrative omics
+      - cross-omics
+      - cis-regulatory
+      - enhancer-promoter
+      - chromatin interaction
+
+  bioinformatics_method:
+    label: 生信方法 / 工具 / 数据库
+    priority: 58
+    keep_if_matched: true
+    keywords:
+      - bioinformatics
+      - algorithm
+      - pipeline
+      - benchmark
+      - tool
+      - database
+      - software
+      - computational method
+      - computational framework
+      - web server
+
+species_or_domain_keywords:
+  plant_focus:
+    label: 植物 / 农学加分
+    priority_bonus: 12
+    keywords:
+      - plant
+      - crop
+      - agriculture
+      - rice
+      - maize
+      - wheat
+      - soybean
+      - cotton
+      - tomato
+      - arabidopsis
+      - brassica
+      - sorghum
+      - barley
+      - legume
+      - cereal
+
+exclude_keywords:
+  - case report
+  - protocol only
+  - editorial
+  - correction
+  - erratum

@@ -1,0 +1,30 @@
+project:
+  name: gnn-literature-daily
+  display_name: 深度学习与生物信息学文献日报
+  timezone: Asia/Shanghai
+  lookback_days:
+    pubmed: 2
+    biorxiv: 3
+    arxiv: 3
+
+runtime:
+  max_results_per_query: 50
+  top_recommendations: 8
+  skip_llm_if_no_api_key: true
+  request_timeout_seconds: 30
+
+sources:
+  pubmed:
+    enabled: true
+  biorxiv:
+    enabled: true
+  arxiv:
+    enabled: true
+
+render:
+  include_full_list: true
+  include_score_details: true
+
+zotero:
+  enabled: false
+  collection_name: DL_GNN_Daily_Report
